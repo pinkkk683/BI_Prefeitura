@@ -43,3 +43,29 @@ Base de dados da execução orçamentária, Secretaria Municipal de Planejamento
 
 ## Ferramentas
 Power BI, Power Query, DAX.
+
+## Chat com IA sobre o orçamento
+
+Além do dashboard, o projeto tem um chat em português para fazer perguntas livres sobre a mesma base, como "quais órgãos menos executam o orçamento?" ou "como evoluiu o gasto com Educação desde 2003?".
+
+![Chat do orçamento](img/chat.gif)
+
+**Como funciona**
+1. A IA recebe a pergunta e escreve uma consulta SQL, usando as regras do modelo (o que é Total Pago, % Executado, por que usar `Cd_Orgao` e não a sigla).
+2. A consulta passa por um filtro que só aceita `SELECT` e roda em um DuckDB sem acesso a arquivos.
+3. A IA resume o resultado em poucas linhas. O app mostra também o SQL e a tabela, para qualquer número poder ser conferido.
+
+O número vem do banco, não do modelo. A IA só traduz a pergunta e explica o resultado.
+
+**Validação**
+- Os testes conferem os totais do dashboard: 149.105 registros, R$ 1.178.629.152.108,85 pagos, 84,7% executado e R$ 117,1 bi pagos em 2024.
+- Os rankings de execução seguem o mesmo critério do Power BI (15 maiores orçamentos), e o chat bate com o dashboard: Habitação 47,29% e Infraestrutura Urbana e Obras 49,50%.
+- Durante os testes, o chat errou duas vezes e eu corrigi: o ranking trazia fundos minúsculos (faltava a regra dos 15 maiores) e a busca por "Educação" voltava vazia (faltava ignorar acentos). As duas regras agora estão no prompt.
+
+**Limites**
+- O chat responde sobre a base inteira e não enxerga os filtros clicados no Power BI.
+- Valores nominais, sem correção pela inflação. 2026 é parcial.
+- Usa o plano gratuito do Gemini, que tem limite de uso.
+
+**Como rodar**
+Os passos estão em [`chat/README.md`](chat/README.md).
