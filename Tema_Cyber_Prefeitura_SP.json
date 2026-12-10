@@ -1,0 +1,144 @@
+{
+  "name": "Cyber Prefeitura SP",
+  "dataColors": [
+    "#00F0FF",
+    "#FF2E9A",
+    "#B14CFF",
+    "#FFD23F",
+    "#39FF9C",
+    "#FF8FC7",
+    "#5B6CFF",
+    "#A9A3C4"
+  ],
+  "background": "#0A0714",
+  "foreground": "#EAF6FF",
+  "tableAccent": "#00F0FF",
+  "good": "#39FF9C",
+  "neutral": "#B14CFF",
+  "bad": "#FF2E9A",
+  "maximum": "#00F0FF",
+  "center": "#B14CFF",
+  "minimum": "#2A1054",
+  "textClasses": {
+    "label": {
+      "fontFace": "Consolas",
+      "fontSize": 11,
+      "color": "#8FA3C7"
+    },
+    "callout": {
+      "fontFace": "Consolas",
+      "fontSize": 30,
+      "color": "#00F0FF"
+    },
+    "title": {
+      "fontFace": "Consolas",
+      "fontSize": 13,
+      "color": "#EAF6FF"
+    },
+    "header": {
+      "fontFace": "Consolas",
+      "fontSize": 12,
+      "color": "#FF2E9A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#120C24"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#00F0FF"
+              }
+            },
+            "radius": 14
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#EAF6FF"
+              }
+            },
+            "fontSize": 13,
+            "fontFamily": "Consolas"
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#8FA3C7"
+              }
+            },
+            "fontSize": 11
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#8FA3C7"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#2A1A4F"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#8FA3C7"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#2A1A4F"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0A0714"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}
