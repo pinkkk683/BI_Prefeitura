@@ -1,7 +1,7 @@
 # Execução orçamentária da Prefeitura de São Paulo (2003 a 2026)
 
 ![Visão geral](img/visao-geral.png)
-![Órgãos](img/orgaos.png)
+![Órgãos](img/orgaos_p2.png)
 
 Dashboard em Power BI com a execução do orçamento da cidade de São Paulo: quanto foi orçado, quanto foi pago e quanto do orçamento deixou de ser executado, por ano, função, órgão e tipo de despesa.
 
